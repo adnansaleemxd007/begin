@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            background-color: #525151;
+            color: aliceblue;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <img src="https://images.pexels.com/photos/11777901/pexels-photo-11777901.jpeg?_gl=1*1mfvvrs*_ga*MjExNjk4MDAxOS4xNzMxMzAzMjE5*_ga_8JE65Q40S6*czE3NTQ0ODU4NDUkbzMkZzEkdDE3NTQ0ODY1MjIkajU0JGwwJGgw" width="400px" height="250px" alt="no image">
+
+    <img src="./person.jpg" width="400px" alt="buildings_view">
+    <picture>
+        <source media="(min-width: 100px)" srcset="./person.jpg" />
+        <source media="(min-width: 100px)" srcset="./person.jpg" />
+        <img src="./person.jpg" alt="">
+    </picture>
+
+<!-- IMAGE MAP GENERATOR -->
+
+<img src="person.jpg" usemap="#image-map">
+<map name="image-map">
+    <area onclick="one()" target="" alt="" title="" href="" coords="124,32,181,104" shape="rect">
+    <area onclick="two()" target="" alt="" title="" href="" coords="3,132,29,155" shape="0">
+</map>
+  
+<script>
+    function one(){
+        alert("you clicked on one")
+    }
+    function two(){
+        alert("you clicked on two")
+    }
+</script>
+
+</body>
+</html>
